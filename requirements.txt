@@ -1,0 +1,6 @@
+openai
+tiktoken
+chromadb
+langgraph
+python-dotenv
+numpy
